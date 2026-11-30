@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>JavaScipt Exercise ></title>
+</head>
+<body>
+	<h1>JavaScipt Exercise 2</h1>
+    
+    ชื่อ: <input type="text" placeholder="ทนงทงทวย" 
+    id="userName">
+	<button
+	    onclick="turn0n()"
+
+	>
+	    Turn on the light
+	</button>
+
+	<p id="statusText"></p>
+
+	<img id="myImg" src="img/pic_bulboff.gif">
+
+	<button
+         onclick="turn0ff()"
+	>
+         Turn off the light
+    </button>
+    <script>
+    	function turn0n() {
+
+    		// สั่งให้เปลี่ยนรูปที่ id myInd เป็น on
+    		document.getElementById('myImg').src='img/pic_bulbon.gif'
+
+    		// ดึงข้อความจาก input id ชื่อว่า userName
+    	    let userName = document.getElementById('userName').value
+
+    	    // เอาข้อความจาก userName+สถานะ แสดงที่ id ชื่อว่า
+    	    // statusText
+
+    	document.getElementById('statusText')
+    	.textContent = userName+'เปิดไฟ'
+    	}
+    </script>
+    <script>
+    	function turn0ff() {
+
+    	// สั่งให้เปลี่ยนรูปที่ id myInd เป็น off
+    	document.getElementById('myImg').src='img/pic_bulboff\.gif'
+
+    	// ดึงข้อความจาก input id ชื่อว่า userName
+    	let userName = document.getElementById('userName').value
+
+    	// เอาข้อความจาก userName+สถานะ แสดงที่ id ชื่อว่า
+    	// statusText
+
+    	document.getElementById('statusText')
+    	.textContent = userName+'ปิดไฟ'
+    	}
+    </script>
+
+
+
+
+</body>
+</html>
